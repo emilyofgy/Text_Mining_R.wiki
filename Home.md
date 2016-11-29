@@ -1,9 +1,6 @@
 I'd like to generate word could of my paper, and I found some useful R scripts shared by Kay Cichini at R-Bloggers and the R scripts are available at https://github.com/gimoya/theBioBucket-Archives/blob/master/R/txtmining_pdf.R. I modified the URL link of pdf file and add several lines to install R packages required by text mining.
 
-The generated word cloud as below.
-
-
-My code
+My code as below.
 # download pdftotxt from 
 # ftp://ftp.foolabs.com/pub/xpdf/xpdfbin-win-3.04.zip
 # and extract to your program files folder
